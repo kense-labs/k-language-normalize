@@ -37,8 +37,7 @@ fn normalize_text(text: const u8[:], lower: bool, max_out: i64) -> NormResult {
                 collapsed -= 1;
                 pending_space = false;
             }
-            if lower && b >= 65 && b <= 90 {
-                let _ = language_normalize_core::to_lower_ascii(b);
+            if lower && language_normalize_core::to_lower_ascii(b) != b {
                 lowered += 1;
             }
             out_len += 1;
