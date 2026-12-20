@@ -1,6 +1,6 @@
 # k-language-normalize
 
-K1760 · 语料清洗 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1760 · 语料清洗 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 语料清洗与规整器，折叠连续空白、去除首尾空白、可选 ASCII 小写折叠并保留非 ASCII UTF-8 字节原样。
 
@@ -11,7 +11,7 @@ K1760 · 语料清洗 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import language_normalize;`：
 
 ```sh
-k add kense-labs/k-language-normalize --version "^0.1.0"
+k add kense-labs/k-language-normalize --version "^0.1.1"
 k lock
 k audit
 ```
