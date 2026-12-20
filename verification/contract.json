@@ -1,0 +1,8 @@
+{
+  "scope": "语料清洗与规整器，折叠连续空白、去除首尾空白、可选 ASCII 小写折叠并保留非 ASCII UTF-8 字节原样。",
+  "domain": "最大输出长度上限、大小写折叠开关与含多余空白/UTF-8 混合语料共 24 组状态。",
+  "mutant": [
+    "    if max_out < 1 || text.len > 256 {",
+    "    if max_out <= 1 || text.len > 256 {"
+  ]
+}
