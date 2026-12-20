@@ -1,7 +1,7 @@
 namespace language_normalize;
 
 import std;
-import .internal.core;
+import .internal.language_normalize_core;
 
 struct NormResult {
     ok:           bool = false,
@@ -28,7 +28,7 @@ fn normalize_text(text: const u8[:], lower: bool, max_out: i64) -> NormResult {
     var seen_any = false;
     for i in 0..text.len {
         let b = text[i];
-        if core::is_ws(b) {
+        if language_normalize_core::is_ws(b) {
             if seen_any { pending_space = true; }
             collapsed += 1;
         } else {
@@ -38,7 +38,7 @@ fn normalize_text(text: const u8[:], lower: bool, max_out: i64) -> NormResult {
                 pending_space = false;
             }
             if lower && b >= 65 && b <= 90 {
-                let _ = core::to_lower_ascii(b);
+                let _ = language_normalize_core::to_lower_ascii(b);
                 lowered += 1;
             }
             out_len += 1;

@@ -1,4 +1,4 @@
-namespace core;
+namespace language_normalize_core;
 
 import std;
 
