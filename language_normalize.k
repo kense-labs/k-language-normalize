@@ -11,13 +11,13 @@ struct NormResult {
     lowercased:   i64  = 0,
 }
 
-fn normalize_diagnostic(rc: i64) -> const u8[:] {
+inline fn normalize_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid max_out or input exceeds 256 bytes"; }
     return "normalized output exceeds max_out";
 }
 
-fn normalize_text(text: const u8[:], lower: bool, max_out: i64) -> NormResult {
+inline fn normalize_text(text: const u8[:], lower: bool, max_out: i64) -> NormResult {
     if max_out < 1 || text.len > 256 {
         return NormResult { ok: false, rc: 1, .. };
     }
